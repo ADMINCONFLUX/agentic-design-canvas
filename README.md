@@ -89,3 +89,20 @@ Per installarla, copia la cartella `skills/agentic-design-canvas/` nella cartell
 Licenza: Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0). Attribuzione da usare: «Agentic Design Canvas di Luigi Greco / Conflux, licenza CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)».
 
 Contatto: https://www.weareconflux.com
+
+## Languages
+
+The skill is available in two languages:
+
+- **Italiano**: [`skills/agentic-design-canvas/SKILL.md`](skills/agentic-design-canvas/SKILL.md) (`name: agentic-design-canvas`). Verdicts: GO, RIFINISCI, RIPENSA.
+- **English**: [`skills/agentic-design-canvas-en/SKILL.md`](skills/agentic-design-canvas-en/SKILL.md) (`name: agentic-design-canvas-en`). Verdicts: GO, REFINE, RETHINK.
+
+Both versions follow the same method, the **Agentic Design Canvas**, a method by Luigi Greco / Conflux, with the same 9 areas, checklist and 5 failure patterns. To install the English version, copy the folder `skills/agentic-design-canvas-en/` into the skills folder of your assistant, as described above for the Italian version.
+
+The English page of the kit is https://www.weareconflux.com/en/agentic-design-kit and the Italian page is https://www.weareconflux.com/it/agentic-design-kit.
+
+
+
+
+
+
