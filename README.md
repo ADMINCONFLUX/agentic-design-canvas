@@ -10,8 +10,8 @@ The skill text is in Italian.
 
 The official home of the Agentic Design Kit is the Conflux website:
 
-- English: https://www.weareconflux.com/en/agentic-design-kit (not yet online)
-- Italiano: https://www.weareconflux.com/it/agentic-design-kit (not yet online)
+- English: [https://www.weareconflux.com/en/agentic-design-kit](https://www.weareconflux.com/en/agentic-design-kit)
+- Italiano: [https://www.weareconflux.com/it/agentic-design-kit](https://www.weareconflux.com/it/agentic-design-kit)
 
 If this repository and the website differ, the website is the reference.
 
@@ -82,7 +82,7 @@ https://www.weareconflux.com
 
 Questo repository contiene la skill dell'**Agentic Design Canvas**, ideato da Luigi Greco / Conflux. La skill porta il metodo dentro un assistente basato sull'intelligenza artificiale (AI): guida nella compilazione delle 9 aree, esegue la checklist e chiude con un verdetto GO, RIFINISCI o RIPENSA.
 
-La casa ufficiale del kit è la pagina Agentic Design Kit sul sito Conflux: https://www.weareconflux.com/it/agentic-design-kit (non ancora online).
+La casa ufficiale del kit è la pagina Agentic Design Kit sul sito Conflux: [https://www.weareconflux.com/it/agentic-design-kit](https://www.weareconflux.com/it/agentic-design-kit).
 
 Per installarla, copia la cartella `skills/agentic-design-canvas/` nella cartella delle skill del tuo assistente, per esempio `.claude/skills/` in Claude Code.
 
@@ -99,7 +99,7 @@ The skill is available in two languages:
 
 Both versions follow the same method, the **Agentic Design Canvas**, a method by Luigi Greco / Conflux, with the same 9 areas, checklist and 5 failure patterns. To install the English version, copy the folder `skills/agentic-design-canvas-en/` into the skills folder of your assistant, as described above for the Italian version.
 
-The English page of the kit is https://www.weareconflux.com/en/agentic-design-kit and the Italian page is https://www.weareconflux.com/it/agentic-design-kit.
+The English page of the kit is [https://www.weareconflux.com/en/agentic-design-kit](https://www.weareconflux.com/en/agentic-design-kit) and the Italian page is [https://www.weareconflux.com/it/agentic-design-kit](https://www.weareconflux.com/it/agentic-design-kit).
 
 
 
